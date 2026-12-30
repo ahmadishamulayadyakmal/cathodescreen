@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cathodescreen"
+version = "0.1.0"
+description = "Screen cathode materials by voltage, stability, and uncertainty. Non-commercial research project."
+requires-python = ">=3.11"
+dependencies = [
+  "numpy", "pandas", "pyarrow", "duckdb", "scikit-learn", "lightgbm", "joblib",
+  "pymatgen", "requests", "fastapi", "uvicorn",
+]
+
+[project.optional-dependencies]
+gnn = ["torch"]
+atomistic = ["torch", "mace-torch==0.3.17", "chgnet==0.4.2", "ase"]
+dev = ["pytest", "httpx", "ruff", "shap", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+
+[project.scripts]
+cathodescreen = "cathodescreen.cli:main"
+
+[tool.setuptools.package-data]
+cathodescreen = ["resources/*.csv"]

@@ -1,0 +1,43 @@
+formula,status,verdict,measured,note,links
+Li2MnPO4F,tested,first,140,"Made by ion exchange from Na2MnPO4F. About 140 mAh/g is reported, up to 197 mAh/g in a patent. The second lithium needs a voltage that breaks down the electrolyte.",https://link.springer.com/article/10.1007/s10854-024-13069-3 https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9130213 https://www.rsc.org/suppdata/cp/c2/c2cp40082k/c2cp40082k.pdf
+Li3VF6,made,first,,"The beta form has been made and tested for taking up more lithium, which is a different reaction. No test of removing lithium was found.",https://doi.org/10.1016/j.jpowsour.2012.01.148
+Li2VF5,computed,first,,Found only as a computed database entry.,https://www.osti.gov/dataexplorer/biblio/dataset/1297730
+Li4V3OF11,computed,first,,Found only as a computed database entry. A related lithium vanadium oxyfluoride has been grown as crystals.,https://www.osti.gov/dataexplorer/biblio/dataset/1749827 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7866034/
+Li2VF4,not_found,first,,One search on lithium vanadium fluorides did not mention it.,
+Li4Mn3F10,not_found,first,,One search found nothing.,
+Li4MnF6,not_found,first,,One search found nothing.,
+Li3Mn(NiO3)2,similar_tested,reference,,"Layered nickel manganese oxide, a known cobalt-free family. LiNi0.5Mn0.5O2 gives about 145 to 153 mAh/g.",https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9865213/ https://www.researchgate.net/publication/255749802_Synthesis_and_electrochemical_properties_of_layered_lithium_transition_metal_oxides
+Li5Mn(Ni2O5)2,similar_tested,reference,,"Layered nickel manganese oxide, a known cobalt-free family. LiNi0.75Mn0.25O2 gives about 165 mAh/g.",https://www.researchgate.net/publication/372849165_Dual-Functional_Boron-Modification_on_Cobalt-Free_Single-Crystal_Layered_Cathode_for_High-Voltage_Lithium-Ion_Batteries
+Li8MnNi7O16,similar_tested,reference,,"Layered nickel manganese oxide, a known cobalt-free family. LiNi0.75Mn0.25O2 gives about 165 mAh/g.",https://www.researchgate.net/publication/372849165_Dual-Functional_Boron-Modification_on_Cobalt-Free_Single-Crystal_Layered_Cathode_for_High-Voltage_Lithium-Ion_Batteries
+Li2TiNiO4,tested,out,153,"Tested. 153 mAh/g on the first cycle, 57 mAh/g after 20 cycles.",https://www.sciencedirect.com/science/article/abs/pii/S037877531300921X
+Li5Ti2Ni3O10,similar_tested,out,,"Close to Li2NiTiO4, which fell from 153 to 57 mAh/g in 20 cycles.",https://www.sciencedirect.com/science/article/abs/pii/S037877531300921X
+Li3Ti(NiO3)2,similar_tested,out,,"Close to Li2NiTiO4, which fell from 153 to 57 mAh/g in 20 cycles.",https://www.sciencedirect.com/science/article/abs/pii/S037877531300921X
+Li2VNiO4,tested,out,,"Tested as a disordered rock salt. 57% of the capacity was left after 50 cycles, over a very wide voltage window.",https://research-management.mq.edu.au/ws/portalfiles/portal/514206465/513781558.pdf
+LiFeO2,tested,out,,"No reversible Fe3+/Fe4+ cycling has been shown in LiFeO2, according to a 2022 paper.",https://iopscience.iop.org/article/10.1149/1945-7111/ac5c41
+Li2FeO2,not_searched,out,,"Needs Fe4+ in an oxide, which has not been shown to cycle in LiFeO2.",https://iopscience.iop.org/article/10.1149/1945-7111/ac5c41
+Li2CrFeO4,not_found,out,,"Needs Fe4+ in an oxide, which has not been shown to cycle in LiFeO2.",https://iopscience.iop.org/article/10.1149/1945-7111/ac5c41
+Li4CrFe3O8,not_searched,out,,"Needs Fe4+ in an oxide, which has not been shown to cycle in LiFeO2.",https://iopscience.iop.org/article/10.1149/1945-7111/ac5c41
+Li4Cr3FeO8,similar_tested,out,,Mostly chromium. LiCrO2 fell from 190 to 145 mAh/g in three cycles.,https://link.springer.com/article/10.1557/s43579-026-00977-0
+Li2FeNiO4,not_found,out,,"Half of the metal is iron and needs Fe4+, which has not been shown to cycle in LiFeO2.",https://iopscience.iop.org/article/10.1149/1945-7111/ac5c41
+Li3Fe(NiO3)2,not_searched,out,,"A third of the metal is iron and needs Fe4+, which has not been shown to cycle in LiFeO2.",https://iopscience.iop.org/article/10.1149/1945-7111/ac5c41
+Li5Fe(Ni2O5)2,not_searched,out,,"A fifth of the metal is iron and needs Fe4+, which has not been shown to cycle in LiFeO2.",https://iopscience.iop.org/article/10.1149/1945-7111/ac5c41
+Li3Cr2NiO6,similar_tested,out,,Mostly chromium. LiCrO2 fell from 190 to 145 mAh/g in three cycles.,https://link.springer.com/article/10.1557/s43579-026-00977-0
+Li4Cr3NiO8,similar_tested,out,,Mostly chromium. LiCrO2 fell from 190 to 145 mAh/g in three cycles.,https://link.springer.com/article/10.1557/s43579-026-00977-0
+Li5Cr2Ni3O10,similar_tested,out,,Rich in chromium. LiCrO2 fell from 190 to 145 mAh/g in three cycles.,https://link.springer.com/article/10.1557/s43579-026-00977-0
+Li4VCr3O8,similar_tested,out,,Mostly chromium. LiCrO2 fell from 190 to 145 mAh/g in three cycles.,https://link.springer.com/article/10.1557/s43579-026-00977-0
+Li2MnCrO4,similar_tested,out,,"Rich in chromium, which reacts by way of Cr6+ in this family. The model does not describe that reaction.",https://www.osti.gov/servlets/purl/1965253
+Li3MnCrNiO6,not_found,out,,"A third of the metal is chromium, which reacts by way of Cr6+ in this family. The model does not describe that reaction.",https://www.osti.gov/servlets/purl/1965253
+Li6V5O12,not_searched,out,,Not searched. Its capacity needs V beyond 4+ in a rock-salt-like oxide.,
+Li7V5O12,not_searched,out,,Not searched. Its capacity needs V beyond 4+ in a rock-salt-like oxide.,
+Na2VNiF7,made,first,,Made as crystals in 1997 (written Na2NiVF7 there). No battery test was found.,https://onlinelibrary.wiley.com/doi/10.1002/zaac.19976231022
+Na2VCuF7,made,first,,Made as crystals in 1997 (written Na2CuVF7 there). No battery test was found.,https://onlinelibrary.wiley.com/doi/10.1002/zaac.19976231022
+NaVF4,made,first,,"Made as crystals in 1997, with a layered structure. No battery test was found.",https://onlinelibrary.wiley.com/doi/10.1002/zaac.19976231022
+Na2MnVF7,tested,reference,120,"Tested. About 120 mAh/g, 93% left after 200 cycles.",https://pubs.rsc.org/en/content/articlelanding/2021/cc/d1cc04449d https://arxiv.org/pdf/2310.04222
+Na2NiMoF7,computed,first,,One of 12 weberites picked by an independent DFT study. No synthesis was found.,https://pubs.rsc.org/en/Content/ArticleLanding/2024/TA/D4TA01895H
+Na4Mn2Si3O10,not_found,first,,One search found nothing. The related Na2MnSiO4 is reported at 210 mAh/g and 3 V.,https://www.sciencedirect.com/science/article/abs/pii/S0378775317307140
+Na3Mn3NiO8,tested,reference,143,"Same composition as Na0.75Ni0.25Mn0.75O2, reported at 143 mAh/g on the first discharge.",https://ui.adsabs.harvard.edu/abs/2024JEnCh..91..501H/abstract
+Na3MnPCO7,tested,reference,125,Tested. About 125 mAh/g.,https://pubs.acs.org/doi/10.1021/cm400805q
+NaFeF3,tested,reference,169,Tested. Reports range from 130 to 197 mAh/g at about 2.6 to 2.8 V.,https://kyushu-u.elsevierpure.com/ja/publications/novel-synthesis-and-electrochemical-properties-of-perovskite-type/ https://www.researchgate.net/publication/316458481_Advanced_Cathode_Materials_for_Sodium-Ion_Batteries_What_Determines_Our_Choices
+Na3V(PO4)2,tested,reference,71,"Tested. About 71 mAh/g at 3.4 to 3.5 V, and only the first sodium comes out reversibly.",https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7070626/
+Na3V2(PO4)3,tested,reference,,"One of the best known sodium cathodes, used here as a check.",https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7394007/
+Na4AlFe3O8,similar_tested,out,,Needs Fe4+. The related NaFeO2 gives about 80 mAh/g and its Fe4+ is unstable.,https://pmc.ncbi.nlm.nih.gov/articles/PMC11857419/ https://pubs.acs.org/doi/10.1021/acs.chemmater.5b02918

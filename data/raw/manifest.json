@@ -1,0 +1,33 @@
+{
+  "verified_at": "2026-12-28T03:00:36.800471+00:00",
+  "sources": {
+    "mp_insertion_electrodes": {
+      "url": "https://materialsproject-build.s3.amazonaws.com/collections/insertion-electrodes/version=2026-09-28/part-00000-af40e6dd-0b34-4d84-a57a-0ae10d4ba855-c000.zstd.parquet",
+      "version": "2026-09-28",
+      "path": "mp/2026-09-28/insertion_electrodes.parquet",
+      "bytes": 52314927,
+      "sha256": "6b4356d304e53cb42de17784d920ba6f87e7a3114c8ec19d52e8fe15740ad122"
+    },
+    "mp_summary": {
+      "url": "https://materialsproject-build.s3.amazonaws.com/collections/summary/version=2026-09-28/part-00000-2cc5f2cc-2a79-4051-b013-2f9dec6a302e-c000.zstd.parquet",
+      "version": "2026-09-28",
+      "path": "mp/2026-09-28/summary.parquet",
+      "bytes": 414503512,
+      "sha256": "669e5a3bdf1644633f8c771a98b434bf449451a9aa6ce2556d0901ba1dff235b"
+    },
+    "jarvis_dft_3d": {
+      "url": "https://ndownloader.figshare.com/files/64391379",
+      "version": "figshare 6815699 v11 (9-24-2025)",
+      "path": "jarvis/2025-09-24/jdft_3d.json.zip",
+      "bytes": 48447610,
+      "sha256": "f9e0a3309f0000d5de1ec9e49c93963109ea45e63f451103f8f6595d2eabf7f5"
+    },
+    "jarvis_dft_3d_2022": {
+      "url": "https://ndownloader.figshare.com/files/38521619",
+      "version": "figshare 6815699 v10 (12-12-2022)",
+      "path": "jarvis/2022-12-12/jdft_3d.json.zip",
+      "bytes": 40811489,
+      "sha256": "d4c64660e9e1fa45c82bd8868a96ec10162195eed69636445972c05550d8d0d6"
+    }
+  }
+}
